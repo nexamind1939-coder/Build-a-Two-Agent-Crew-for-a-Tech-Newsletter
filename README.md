@@ -36,3 +36,15 @@ Tech in 5 lines
 3. <third story, one line>
 Why it matters: <one line>
 ```
+
+## Sample run (December 18, 2026, `openai/gpt-4o-mini`)
+
+The Researcher ran 3 Serper news searches and picked 3 stories dated that day. The Writer turned them into:
+
+```
+Tech in 5 lines
+1. Tech stocks surge as AI optimism returns, boosted by Nvidia's soaring share prices.
+2. NeuroNOS merges with Univo, guided by two Nobel laureates, impacting tech and biotech sectors.
+3. Trump Media & Technology's merger with Tae Technologies is set to finalize today, highlighting active tech mergers.
+Why it matters: These developments reflect renewed confidence in tech innovation and strategic partnerships shaping the industry's future.
+```
