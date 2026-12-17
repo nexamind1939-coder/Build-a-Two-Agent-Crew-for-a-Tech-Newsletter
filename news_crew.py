@@ -5,6 +5,7 @@ Needs these environment variables (never hard-code them):
     OPENAI_API_KEY  your OpenAI key
     SERPER_API_KEY  your free key from https://serper.dev
     MODEL           optional, e.g. openai/gpt-4o-mini
+They can also go in a .env file next to this script (it is git-ignored).
 
 Design decisions:
 - Hand-over: the Writer's task lists the Researcher's task in `context=[find]`,
@@ -21,6 +22,11 @@ from datetime import date
 
 from crewai import Agent, Crew, Process, Task
 from crewai_tools import SerperDevTool
+from dotenv import load_dotenv
+
+# Copy any keys from a local .env file (git-ignored) into the environment.
+# Keys already set in the shell take precedence.
+load_dotenv()
 
 for key in ("OPENAI_API_KEY", "SERPER_API_KEY"):
     if not os.environ.get(key):

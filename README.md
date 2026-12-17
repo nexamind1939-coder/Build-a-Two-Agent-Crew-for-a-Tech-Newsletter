@@ -25,6 +25,8 @@ $env:MODEL="openai/gpt-4o-mini"         # optional
 python news_crew.py
 ```
 
+Or put the same three keys in a `.env` file next to `news_crew.py` (`KEY=value`, one per line). The script loads it into the environment at startup, and `.env` is git-ignored.
+
 Expected output shape:
 
 ```
