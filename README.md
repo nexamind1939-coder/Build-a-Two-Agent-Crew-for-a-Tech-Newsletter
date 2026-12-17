@@ -1,2 +1,36 @@
 # Build a Two-Agent Crew for a Tech Newsletter
 1. Problem Statement Yesterday one agent worked alone. Today two work in a line. Build a CrewAI crew with a Researcher that can search the web using SerperDevTool and a Writer that cannot search at all. The Researcher finds today's top 3 tech news stories; the Writer turns them into a 5-line newsletter. The tasks run sequentially, and the second only works if you hand it the first's output.
+
+## How it works
+
+All code is in `news_crew.py`.
+
+| Agent | Tools | Task |
+|---|---|---|
+| Tech News Researcher | `SerperDevTool` (news search) | Find today's top 3 tech stories and return them as 3 numbered blocks (headline, source, date, summary, URL) |
+| Tech Newsletter Writer | none | Turn those 3 stories into a 5-line newsletter |
+
+- **Hand-over:** the Writer's task sets `context=[find]`, so CrewAI passes the Researcher's output into the Writer's prompt. Without it the Writer would get nothing.
+- **Why the Writer has no tools:** a Writer that can search would go and research again instead of writing.
+- **What "5 lines" means:** a title line, three numbered story lines, and one "Why it matters" line. The Writer's `expected_output` says so.
+- The tasks run in order with `process=Process.sequential`, and `verbose=True` is set on both agents and the crew.
+
+## Run it
+
+```powershell
+pip install "crewai[tools]"
+$env:OPENAI_API_KEY="your-openai-key"
+$env:SERPER_API_KEY="your-serper-key"   # free key from https://serper.dev
+$env:MODEL="openai/gpt-4o-mini"         # optional
+python news_crew.py
+```
+
+Expected output shape:
+
+```
+Tech in 5 lines
+1. <first story, one line>
+2. <second story, one line>
+3. <third story, one line>
+Why it matters: <one line>
+```
