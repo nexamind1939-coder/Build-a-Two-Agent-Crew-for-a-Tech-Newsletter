@@ -1,0 +1,2 @@
+# Build a Two-Agent Crew for a Tech Newsletter
+1. Problem Statement Yesterday one agent worked alone. Today two work in a line. Build a CrewAI crew with a Researcher that can search the web using SerperDevTool and a Writer that cannot search at all. The Researcher finds today's top 3 tech news stories; the Writer turns them into a 5-line newsletter. The tasks run sequentially, and the second only works if you hand it the first's output.
