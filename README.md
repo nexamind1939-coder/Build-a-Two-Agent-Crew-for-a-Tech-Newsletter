@@ -37,7 +37,9 @@ Tech in 5 lines
 Why it matters: <one line>
 ```
 
-## Sample run (December 18, 2026, `openai/gpt-4o-mini`)
+## Sample runs (`openai/gpt-4o-mini`)
+
+### Run 1: December 18, 2026
 
 The Researcher ran 3 Serper news searches and picked 3 stories dated that day. The Writer turned them into:
 
@@ -47,4 +49,16 @@ Tech in 5 lines
 2. NeuroNOS merges with Univo, guided by two Nobel laureates, impacting tech and biotech sectors.
 3. Trump Media & Technology's merger with Tae Technologies is set to finalize today, highlighting active tech mergers.
 Why it matters: These developments reflect renewed confidence in tech innovation and strategic partnerships shaping the industry's future.
+```
+
+### Run 2: December 18, 2026 (same day, later)
+
+The Researcher searched with different wording this time, so two of the three stories changed. The Nvidia story appeared in both runs.
+
+```
+Tech in 5 lines
+1. Wolfspeed's stock surged after a $600 million collaboration announcement with Micron, landing on the NYSE top gainers list.
+2. The tech sector rebounded as Nvidia shares soared, fueled by renewed optimism about artificial intelligence advancements.
+3. Allstate is grappling with a persistent AI cyberattack affecting three operational functions since mid-November.
+Why it matters: Together, these stories highlight the volatile nature of tech investments and the ongoing cybersecurity challenges in the industry.
 ```
